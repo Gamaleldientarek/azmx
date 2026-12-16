@@ -8,12 +8,12 @@ If you find a problem, such as a command or link in the guides or the manifest p
 
 ## What is in scope
 
-- `.claude-plugin/marketplace.json` and the three plugin sources it points at.
+- `.claude-plugin/marketplace.json` and the four plugin sources it points at.
 - `README.md` and `INSTALL.md`: every command and link a reader is asked to trust.
 - `brand/index.html`: the frozen gallery page served at `gamaleldientarek.github.io/azmx/brand/`.
 - The frozen assets under `brand/`, `colab/` and `majarah/`. They must never change; CI fails any pull request that touches them.
 
-A vulnerability in a skill itself belongs to that skill's repository: [azmx-brand](https://github.com/Gamaleldientarek/azmx-brand/blob/main/SECURITY.md), [colab-design](https://github.com/Gamaleldientarek/colab-design/blob/main/SECURITY.md), [majarah-design](https://github.com/Gamaleldientarek/majarah-design).
+A vulnerability in a skill itself belongs to that skill's repository: [azmx-brand](https://github.com/Gamaleldientarek/azmx-brand/blob/main/SECURITY.md), [colab-design](https://github.com/Gamaleldientarek/colab-design/blob/main/SECURITY.md), [majarah-design](https://github.com/Gamaleldientarek/majarah-design), [anatomi-brand](https://github.com/Gamaleldientarek/anatomi-brand).
 
 ## How secrets are handled
 

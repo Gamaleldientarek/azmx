@@ -87,6 +87,33 @@
       ],
       "category": "design",
       "homepage": "https://github.com/Gamaleldientarek/majarah-design"
+    },
+    {
+      "name": "anatomi-brand",
+      "description": "The Anatomi brand system. Strategy, voice and approved EN/AR lines, logo and lockups, colour tokens with three modes, typography, 126 pattern tiles, 36 chart glyphs, 18 icons, motion, deck, social and email starters, a contrast and brand checker.",
+      "source": {
+        "source": "github",
+        "repo": "Gamaleldientarek/anatomi-brand"
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Gamal Eldien",
+        "url": "https://gamaleldien.com"
+      },
+      "repository": "https://github.com/Gamaleldientarek/anatomi-brand",
+      "keywords": [
+        "design-system",
+        "brand",
+        "figma",
+        "design-tokens",
+        "azmx",
+        "anatomi"
+      ],
+      "category": "design",
+      "homepage": "https://github.com/Gamaleldientarek/anatomi-brand"
     }
   ]
 }
